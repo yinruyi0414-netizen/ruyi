@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>尹如意 | Ruyi's Portfolio</title>
+    <!-- 引入 Tailwind CSS (样式库) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Lucide Icons (图标库) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        /* 自定义一些动画效果 */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans text-slate-900">
+
+    <!-- 导航栏 -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <span class="text-xl font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                Ruyi.
+            </span>
+            <div class="hidden md:flex gap-8 text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-blue-600 transition">关于我</a>
+                <a href="#work" class="hover:text-blue-600 transition">工作</a>
+                <a href="#create" class="hover:text-blue-600 transition">创造</a>
+                <a href="#life" class="hover:text-blue-600 transition">生活</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / About -->
+    <header id="about" class="pt-32 pb-20 px-6 overflow-x-clip">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center gap-16">
+                
+                <!-- 头像区域 -->
+                <div class="relative group shrink-0 mt-8 md:mt-0">
+                    <!-- 主头像框 -->
+                    <div class="w-48 h-48 rounded-full bg-gradient-to-br from-blue-400 via-purple-400 to-pink-400 p-1 shadow-xl transition-transform duration-500 group-hover:scale-105 relative z-10">
+                        <div class="w-full h-full rounded-full bg-white flex items-center justify-center overflow-hidden relative border-4 border-white">
+                            <!-- ✅ 图片替换处 1：头像 -->
+                            <img src="./avatar.jpg" alt="尹如意" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                    
+                    <!-- 悬浮标签 -->
+                    <div class="absolute -top-8 -right-8 bg-black text-white px-3 py-1.5 rotate-6 z-20 shadow-lg border-2 border-white rounded-full flex items-center text-sm font-bold">
+                        <i data-lucide="cpu" class="w-3 h-3 mr-1"></i> Vibe Coder
+                    </div>
+                    
+                    <div class="absolute -top-6 -left-10 bg-yellow-400 text-yellow-950 px-3 py-1.5 -rotate-12 z-20 shadow-md border-2 border-white rounded-full text-sm font-bold">
+                        ⚡️ 00后
+                    </div>
+                    
+                    <div class="absolute -bottom-4 -right-6 bg-pink-100 text-pink-700 px-3 py-1.5 rotate-3 z-20 border-2 border-white shadow-sm rounded-full flex items-center text-xs font-bold">
+                        <i data-lucide="clapperboard" class="w-3 h-3 mr-1"></i> 前影视制片
+                    </div>
+                    
+                    <div class="absolute -bottom-6 -left-6 bg-blue-100 text-blue-800 px-3 py-1.5 -rotate-6 z-20 border-2 border-white shadow-sm rounded-full flex items-center text-xs font-bold">
+                        <i data-lucide="coffee" class="w-3 h-3 mr-1"></i> 瑞幸纸袋收藏家
+                    </div>
+
+                    <div class="absolute top-1/2 -left-16 -translate-y-1/2 bg-orange-100 text-orange-800 px-3 py-1.5 -rotate-3 z-0 shadow-sm border border-orange-200 rounded-full flex items-center text-xs font-bold">
+                        <i data-lucide="cat" class="w-3 h-3 mr-1"></i> 猫奴
+                    </div>
+                </div>
+
+                <!-- 个人介绍文字 -->
+                <div class="flex-1 text-center md:text-left z-10">
+                    <h1 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+                        嗨，我是<span class="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">尹如意</span>
+                    </h1>
+                    <p class="text-xl text-slate-600 mb-6 leading-relaxed">
+                        一个相信<strong>「AI是杠杆，创造力是支点」</strong>的探索者。<br/>
+                        白天做市场增长，晚上用 Vibe Coding 造各种好玩的东西。
+                    </p>
+
+                    <!-- 数据栏 -->
+                    <div class="grid grid-cols-3 gap-4 md:gap-8 border-t border-slate-200 pt-6">
+                        <div>
+                            <div class="text-2xl md:text-3xl font-bold text-slate-900 flex items-center justify-center md:justify-start gap-1">
+                                1.2 <span class="text-slate-400 text-lg">→</span> 4.5
+                            </div>
+                            <div class="text-xs md:text-sm text-slate-500 font-medium mt-1">
+                                对接渠道 ROI 增长
+                            </div>
+                        </div>
+                        <div>
+                            <div class="text-2xl md:text-3xl font-bold text-slate-900">157w+</div>
+                            <div class="text-xs md:text-sm text-slate-500 font-medium mt-1">爆款视频播放</div>
+                        </div>
+                        <div>
+                            <div class="text-2xl md:text-3xl font-bold text-slate-900">6+</div>
+                            <div class="text-xs md:text-sm text-slate-500 font-medium mt-1">自研AI提效工具</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 pb-20">
+        
+        <!-- Work Section -->
+        <section id="work" class="mb-24 scroll-mt-24">
+            <div class="flex items-center gap-3 mb-8">
+                <div class="p-2 bg-blue-100 rounded-xl">
+                    <i data-lucide="briefcase" class="w-6 h-6 text-blue-600"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-slate-900">工作：增长是一门手艺</h2>
+            </div>
+
+            <div class="space-y-6">
+                <!-- 卡片 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                    <div class="h-1.5 bg-gradient-to-r from-blue-500 to-cyan-400"></div>
+                    <div class="p-6 pb-2">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-3">
+                            <div class="flex items-center gap-3">
+                                <h3 class="text-xl font-bold text-slate-900">商务 BD & 市场增长</h3>
+                                <span class="text-blue-600 bg-blue-50 border border-blue-200 text-xs px-2 py-1 rounded">2024.07 - 至今</span>
+                            </div>
+                            <div class="text-right flex flex-col items-end gap-1">
+                                <div class="text-slate-800 font-bold text-base">领世1对1</div>
+                                <div class="px-2 py-1 bg-slate-100 rounded text-slate-600 text-xs font-medium border border-slate-200">
+                                    网易有道旗下高端1对1在线教育品牌
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6 mt-2">
+                            <div class="p-4 bg-slate-50 rounded-xl space-y-3">
+                                <div class="flex items-center gap-2">
+                                    <div class="p-1.5 bg-blue-100 rounded text-blue-600"><i data-lucide="trending-up" class="w-4 h-4"></i></div>
+                                    <span class="font-bold text-slate-800">多渠道获客</span>
+                                </div>
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    关注 GMV 与 ROI。通过精细化运营与数据清洗，将核心渠道的健康度与营收能力提升了一个台阶。
+                                    <span class="block mt-2 font-medium text-blue-700">🚀 核心渠道月度 ROI 从 1.2 提升至 4.5</span>
+                                </p>
+                            </div>
+                            <div class="p-4 bg-slate-50 rounded-xl space-y-3">
+                                <div class="flex items-center gap-2">
+                                    <div class="p-1.5 bg-purple-100 rounded text-purple-600"><i data-lucide="zap" class="w-4 h-4"></i></div>
+                                    <span class="font-bold text-slate-800">自然流获客</span>
+                                </div>
+                                <p class="text-sm text-slate-600 leading-relaxed">
+                                    验证“短视频+直播”公私域联动模型。制作 <strong>157万+</strong> 播放爆款短视频，为直播引流 2000+ 精准用户。产出多条 10w+ 爆款视频。
+                                    <span class="block mt-2 font-bold text-orange-600 bg-orange-50 inline-block px-2 py-0.5 rounded">🔥 懂爆款逻辑</span>
+                                </p>
+                            </div>
+                        </div>
+
+                        <hr class="border-slate-100">
+
+                        <div>
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-center mb-4 gap-2">
+                                <h4 class="font-bold text-slate-900 flex items-center gap-2">
+                                    <i data-lucide="award" class="w-4 h-4 text-yellow-500"></i> 团队认可
+                                </h4>
+                                <span class="px-3 py-1 bg-yellow-50 text-yellow-800 text-xs font-bold rounded-full border border-yellow-200 shadow-sm">
+                                    🏆 2025年累计 7 个月绩效 120%
+                                </span>
+                            </div>
+                            
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <div class="relative p-4 bg-white border border-slate-100 shadow-sm rounded-xl hover:border-yellow-200 transition-colors">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <span class="bg-yellow-500 text-white text-xs px-2 py-0.5 rounded">Q4 季度标兵</span>
+                                        <span class="text-sm font-bold text-yellow-800">创新破局者</span>
+                                    </div>
+                                    <p class="text-sm text-slate-700 italic leading-relaxed">
+                                        "有意识地在工作流程中寻找AI提效办法，为团队推进「AI全流程深度渗透」埋下种子。"
+                                    </p>
+                                    <p class="text-xs text-slate-400 mt-2 text-right">—— 部门主管领导评语</p>
+                                </div>
+                                <div class="relative p-4 bg-white border border-slate-100 shadow-sm rounded-xl hover:border-blue-200 transition-colors">
+                                    <div class="flex items-center gap-2 mb-2">
+                                        <span class="bg-blue-500 text-white text-xs px-2 py-0.5 rounded">2月 月度标兵</span>
+                                        <span class="text-sm font-bold text-blue-800">靠谱实干家</span>
+                                    </div>
+                                    <p class="text-sm text-slate-700 italic leading-relaxed">
+                                        "临危受命接手视频号，品质大幅提升。凡事有交代，件件有着落，事事有回音。"
+                                    </p>
+                                    <p class="text-xs text-slate-400 mt-2 text-right">—— 部门主管领导评语</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- UGC 卡片 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100">
+                    <div class="h-1.5 bg-gradient-to-r from-purple-500 to-pink-400"></div>
+                    <div class="p-6">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-2 mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">UGC 工业化生产体系</h3>
+                            <span class="bg-purple-100 text-purple-700 hover:bg-purple-200 border border-purple-200 text-sm px-3 py-1 rounded-full">从0到1搭建</span>
+                        </div>
+                        <p class="text-sm text-slate-500 mb-6">已实现：能招到人、能快速上手、能稳定交付、能管得住、能扩规模</p>
+                        
+                        <div class="flex flex-col md:flex-row gap-6 items-center">
+                            <div class="w-full md:w-1/3 space-y-2">
+                                <div class="flex justify-between p-2 bg-slate-50 rounded">
+                                    <span class="text-sm text-slate-500">招募兼职</span>
+                                    <span class="font-bold text-slate-900">111人</span>
+                                </div>
+                                <div class="flex justify-between p-2 bg-slate-50 rounded">
+                                    <span class="text-sm text-slate-500">管理账号</span>
+                                    <span class="font-bold text-slate-900">213个</span>
+                                </div>
+                                <div class="flex justify-between p-2 bg-slate-50 rounded">
+                                    <span class="text-sm text-slate-500">笔记产出</span>
+                                    <span class="font-bold text-slate-900">6946篇</span>
+                                </div>
+                            </div>
+                            
+                            <div class="flex-1 space-y-3">
+                                <div class="flex items-start gap-2">
+                                    <span class="border rounded px-1.5 text-xs mt-0.5">SOP化招募</span>
+                                    <span class="text-sm text-slate-600">校园/社群裂变，快速组建百人团队。</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="border rounded px-1.5 text-xs mt-0.5">自动化派单</span>
+                                    <span class="text-sm text-slate-600">表格+群公告自动分发任务，降低管理成本。</span>
+                                </div>
+                                <div class="flex items-start gap-2">
+                                    <span class="border rounded px-1.5 text-xs mt-0.5">AI 赋能</span>
+                                    <span class="text-sm text-slate-600">日产50+篇，提升小红书搜索面“正反馈”密度与话题攻占率。</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Create Section -->
+        <section id="create" class="mb-24 scroll-mt-24">
+            <div class="flex items-center gap-3 mb-8">
+                <div class="p-2 bg-purple-100 rounded-xl">
+                    <i data-lucide="cpu" class="w-6 h-6 text-purple-600"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-slate-900">创造：用工具解决业务痛点</h2>
+            </div>
+
+            <!-- Game Project -->
+            <div class="bg-slate-900 text-white rounded-xl shadow-xl mb-8 overflow-hidden">
+                <div class="grid md:grid-cols-2">
+                    <div class="p-8 flex flex-col justify-center order-2 md:order-1">
+                        <div class="flex items-center gap-2 mb-4">
+                            <span class="bg-yellow-500 text-yellow-950 text-xs px-2 py-1 rounded font-bold">AWS 开发者活动</span>
+                            <span class="text-yellow-200/80 text-sm font-bold">✨ 现场票选最佳创意</span>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3">《幻境巫师·霍格沃滋期末考》</h3>
+                        <p class="text-slate-300 mb-6 leading-relaxed text-sm">
+                            手势互动小游戏 👋<br/>
+                            通过摄像头识别手势进行体感交互，大家玩得很开心。AI 让我拥有魔法。
+                        </p>
+                        <div class="flex flex-wrap gap-2 text-xs text-slate-400 font-mono">
+                            <span class="px-2 py-1 bg-white/10 rounded border border-white/10">Cursor</span>
+                            <span class="px-2 py-1 bg-white/10 rounded border border-white/10">Gemini</span>
+                            <span class="px-2 py-1 bg-white/10 rounded border border-white/10">Kiro</span>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-slate-800 min-h-[280px] flex items-center justify-center relative group order-1 md:order-2">
+                        <!-- ✅ 视频替换处：wizard-game.mp4 -->
+                        <video src="./wizard-game.mp4" controls class="w-full h-full object-cover absolute inset-0"></video>
+                        <!-- 如果视频加载失败或未播放，显示个提示图标 -->
+                        <div class="pointer-events-none z-10 flex flex-col items-center">
+                            <div class="w-16 h-16 bg-white/20 rounded-full flex items-center justify-center mb-3 backdrop-blur-sm border border-white/30">
+                                <i data-lucide="play" class="w-6 h-6 text-white ml-1"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools Grid -->
+            <h3 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                <i data-lucide="zap" class="w-5 h-5 text-yellow-500"></i> 工作场景实战工具
+            </h3>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+                
+                <!-- Tool 1 -->
+                <div class="group bg-white rounded-xl border border-slate-200 hover:shadow-md transition-all overflow-hidden">
+                    <div class="h-32 bg-blue-50 relative">
+                        <!-- ✅ 图片替换处 -->
+                        <img src="./tool-alarm.jpg" class="w-full h-full object-cover" alt="复投闹钟">
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-slate-900">智能复投闹钟</h4>
+                            <span class="text-[10px] bg-slate-100 text-slate-500 px-2 py-1 rounded">资产管理</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mb-3 line-clamp-2">
+                            自动计算达人“养成保护期”，日历视图提醒“今日可复投”。
+                        </p>
+                        <div class="text-xs font-bold text-blue-700 bg-blue-50 px-2 py-1 rounded inline-block">
+                           Target：防止流失，抓住回头客
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tool 2 -->
+                <div class="group bg-white rounded-xl border border-slate-200 hover:shadow-md transition-all overflow-hidden">
+                    <div class="h-32 bg-orange-50 relative">
+                        <!-- ✅ 图片替换处 -->
+                        <img src="./tool-scraper.jpg" class="w-full h-full object-cover" alt="竞品捕捉">
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-slate-900">竞品/热点捕捉器</h4>
+                            <span class="text-[10px] bg-slate-100 text-slate-500 px-2 py-1 rounded">Coze+飞书</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mb-3 line-clamp-2">
+                            自动抓取关键词笔记同步到多维表格。
+                        </p>
+                        <div class="text-xs font-bold text-orange-700 bg-orange-50 px-2 py-1 rounded inline-block">
+                           ROI：自动化调研，节省80%时间
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tool 3 -->
+                <div class="group bg-white rounded-xl border border-slate-200 hover:shadow-md transition-all overflow-hidden">
+                    <div class="h-32 bg-green-50 relative">
+                        <!-- ✅ 图片替换处 -->
+                        <img src="./tool-clean.jpg" class="w-full h-full object-cover" alt="线索清洗">
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-slate-900">线索自动清洗-AI Coding</h4>
+                            <span class="text-[10px] bg-slate-100 text-slate-500 px-2 py-1 rounded">Python</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mb-3 line-clamp-2">
+                            一键将非标文本转为标准格式。
+                        </p>
+                        <div class="text-xs font-bold text-green-700 bg-green-50 px-2 py-1 rounded inline-block">
+                           效率：30s-1分钟/条 → 1秒/批量
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tool 4 -->
+                <div class="group bg-white rounded-xl border border-slate-200 hover:shadow-md transition-all overflow-hidden">
+                    <div class="h-32 bg-indigo-50 relative">
+                        <!-- ✅ 图片替换处 -->
+                        <img src="./tool-map.jpg" class="w-full h-full object-cover" alt="地域决策">
+                    </div>
+                    <div class="p-4">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="font-bold text-slate-900">线索地域质量检测</h4>
+                            <span class="text-[10px] bg-slate-100 text-slate-500 px-2 py-1 rounded">数据决策</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mb-3 line-clamp-2">
+                            批量识别城市等级，自动匹配高转化地区库。
+                        </p>
+                        <div class="text-xs font-bold text-indigo-700 bg-indigo-50 px-2 py-1 rounded inline-block">
+                           Result：优先回捞高价值线索
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tool 5 (Large) -->
+                <div class="group bg-white rounded-xl border border-slate-200 hover:shadow-md transition-all overflow-hidden md:col-span-2">
+                    <div class="flex flex-col md:flex-row h-full">
+                        <div class="w-full md:w-48 h-32 md:h-auto bg-purple-50 relative shrink-0">
+                            <!-- ✅ 图片替换处 -->
+                            <img src="./tool-agent.jpg" class="w-full h-full object-cover" alt="智能体">
+                        </div>
+                        <div class="p-4 flex flex-col justify-center flex-1">
+                            <div class="flex justify-between items-start mb-2">
+                                <h4 class="font-bold text-slate-900">小红书笔记生成智能体</h4>
+                                <span class="text-xs text-purple-600 border border-purple-200 px-2 py-1 rounded">豆包上线</span>
+                            </div>
+                            <p class="text-xs text-slate-500 mb-3 leading-relaxed">
+                                解决规模化与标准化的矛盾。已上线豆包商店。
+                                根据不同笔记类型（学科/体验/晒单）拆分设计，打造“指令即内容”的生产流。
+                            </p>
+                            <div class="flex gap-2">
+                                <span class="text-xs font-bold text-purple-700 bg-purple-50 px-2 py-1 rounded">周产 500+ 篇</span>
+                                <span class="text-xs font-bold text-purple-700 bg-purple-50 px-2 py-1 rounded">120+ 兼职使用</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Life Section -->
+        <section id="life" class="mb-20 scroll-mt-24">
+            <div class="flex items-center gap-3 mb-8">
+                <div class="p-2 bg-green-100 rounded-xl">
+                    <i data-lucide="heart" class="w-6 h-6 text-green-600"></i>
+                </div>
+                <h2 class="text-2xl font-bold text-slate-900">生活：自律即自由</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- 健身卡片 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-slate-100 group">
+                    <div class="grid grid-cols-2 h-64">
+                        <div class="bg-slate-200 relative">
+                            <!-- ✅ 图片替换处：健身照 -->
+                            <img src="./fitness-photo.jpg" class="w-full h-full object-cover" alt="健身照">
+                        </div>
+                        <div class="bg-slate-300 relative">
+                            <!-- ✅ 图片替换处：证书 -->
+                            <img src="./fitness-cert.jpg" class="w-full h-full object-cover" alt="证书">
+                        </div>
+                    </div>
+                    <div class="p-6 relative">
+                        <div class="absolute -top-6 left-6 flex gap-2">
+                            <span class="bg-green-600 text-white shadow-xl px-3 py-1.5 border-2 border-white text-base rounded font-bold">
+                              💪 半年减重 25 斤
+                            </span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-800 mb-2 mt-4">掌控身体</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            获得中国健美协会专业健身教练证书。
+                            我相信<strong>身体管理是项目管理的基础</strong>，控制好身体，才能掌控好业务。
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 信条卡片 -->
+                <div class="bg-white rounded-xl shadow-lg border border-slate-100 p-8 flex flex-col justify-center">
+                    <h3 class="text-xl font-bold text-slate-800 mb-6">我相信的事</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-lg transition hover:bg-slate-100 hover:scale-[1.02]">
+                            <span class="text-xl">🔧</span>
+                            <span class="text-slate-700 text-sm font-medium">BD 的尽头是高效，高效的方法是工具</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-lg transition hover:bg-slate-100 hover:scale-[1.02]">
+                            <span class="text-xl">📊</span>
+                            <span class="text-slate-700 text-sm font-medium">数据不会说谎，但需要被清洗和看见</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-lg transition hover:bg-slate-100 hover:scale-[1.02]">
+                            <span class="text-xl">🚀</span>
+                            <span class="text-slate-700 text-sm font-medium">AI 是杠杆，业务洞察力是支点</span>
+                        </div>
+                        <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-lg transition hover:bg-slate-100 hover:scale-[1.02]">
+                            <span class="text-xl">💪</span>
+                            <span class="text-slate-700 text-sm font-medium">保持好奇，保持强壮</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Contact -->
+        <section class="text-center py-16 px-8 bg-gradient-to-r from-blue-600 to-purple-600 rounded-3xl text-white shadow-2xl mx-auto">
+            <h2 class="text-3xl font-bold mb-4">一起变好玩吧！✨</h2>
+            <p class="text-blue-100 mb-8 max-w-md mx-auto">
+                无论是市场合作、达人投放资源，还是想交流 AI 提效工具，都欢迎联系我。
+            </p>
+            <div class="flex justify-center">
+                <a href="mailto:15895825765@163.com" class="inline-flex items-center justify-center gap-2 bg-white text-blue-600 px-8 py-4 rounded-xl font-semibold hover:bg-blue-50 transition shadow-lg hover:-translate-y-1">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                    15895825765@163.com
+                </a>
+            </div>
+            <p class="text-blue-200 text-sm mt-6 flex items-center justify-center gap-1">
+                <i data-lucide="map-pin" class="w-4 h-4"></i> 北京
+            </p>
+        </section>
+    </main>
+
+    <footer class="py-8 text-center text-slate-400 text-sm space-y-2">
+        <p>© 2026 尹如意 · Built with 💜 and Vibe Coding</p>
+        <p class="text-xs text-slate-300">是的，这个网站也是 Vibe Coding 做的 😉</p>
+    </footer>
+
+    <!-- 初始化图标 -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
